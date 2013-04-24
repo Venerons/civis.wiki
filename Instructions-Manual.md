@@ -1,5 +1,11 @@
 Welcome to CivJS, the JavaScript Civilization Game!
 
+## Index
+* [Winning](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#winning)
+* [Units](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#units)
+* [Settling](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#settling)
+* [Fighting](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#fighting)
+
 ## Winning
 winning instructions
 
