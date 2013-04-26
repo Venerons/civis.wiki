@@ -6,7 +6,7 @@ This document outlines the general goals for CivJS development.
 
 * Finish canvas engine conversion
 
-## May 2013
+### May 2013
 
 * Complete revision of the code for bugfix and tweaks
 * Automated production build process
