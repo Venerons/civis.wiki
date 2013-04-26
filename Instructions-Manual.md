@@ -4,7 +4,7 @@ Welcome to CivJS, the JavaScript Civilization Game!
 
 ## Index
 * [Winning](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#winning)
-* [The Map](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#the%20map)
+* [The Map](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#the-map)
 * [Units](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#units)
 * [Settling](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#settling)
 * [Fighting](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#fighting)
