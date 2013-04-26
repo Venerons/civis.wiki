@@ -9,6 +9,8 @@ This document outlines the general goals for CivJS development.
 ### May 2013
 
 * Complete revision of the code for bugfix and tweaks
+* better generateMap()
+* selectDestinations() that controls also the fog tiles
 * Automated production build process
 
 ### Version 1.0.0 (Unscheduled)
