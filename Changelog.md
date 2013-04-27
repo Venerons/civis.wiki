@@ -1,4 +1,18 @@
+# CivJS Changelog
+
 _Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
+
+### Update 27/04/2013 (Version 0.1.0)
+
+* Complete conversion of the rendering engine from DOM rendering to Canvas rendering
+* Infinite list of bug fixs and performance boosts.
+* Lots of new features, like focusNext(), info messages, and many others
+* Preload images at startup
+* New docs and wiki
+* New project structure
+* New graphics (not yet final, however)
+* New export map data pressing [ctlr] + [e]
+* New custom initial map settings
 
 ### Update 20/01/2013
 
