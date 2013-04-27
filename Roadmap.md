@@ -1,5 +1,3 @@
-# CivJS Roadmap
-
 _Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
 
 This document outlines the general goals for CivJS ongoing development.
