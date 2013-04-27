@@ -4,13 +4,12 @@ This document outlines the general goals for CivJS ongoing development.
 
 ### April 2013
 
-* Finish canvas engine conversion
 * Publish complete project wiki
-* selectDestinations() that controls also the fog tiles (COSA AVRO' VOLUTO DIRE?)
-* precaricare tutte le immagini all'inizio in un oggetto globale, e poi recuperarle sempre da là
+* selectDestinations() that controls also the fog tiles (decidere se un unità può spostarsi direttamente su un tile coperto da nebbia o se deve prima scoprirlo passandoci accanto (permetterebbe un grosso risparmio di calcoli, ma sarebbe limitativo per le unità che hanno tanti Mov))
 
 ### May 2013
 
+* start implementing civilizations and settling
 * Complete revision of the code for bugfix and tweaks
 * better generateMap()
 * Automated production build process
