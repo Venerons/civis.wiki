@@ -3,26 +3,46 @@ _Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
 Welcome to CivJS, the JavaScript Civilization Game!
 
 ## Index
-* [Winning](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#winning)
-* [The Map](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#the-map)
-* [Units](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#units)
-* [Settling](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#settling)
-* [Fighting](https://github.com/Venerons/CivJS/wiki/Instructions-Manual#fighting)
+* [Winning](#winning)
+* [The Map](#the-map)
+* [Units](#units)
+* [Settling](#settling)
+* [Fighting](#fighting)
+* [Society](#society)
 
 ## Winning
-winning instructions
+A victory can be achieved in four different ways.
+
+* Domination: capture all cities of the game.
+* Culture: Obtain 10,000 culture point.
+* Economic: Acquire 10,000 Gold.
+* Technological: Be the first to reach Alpha Centauri. 
+
+As a civilization nears one of the above mentioned victory conditions, all other civilizations will usually declare war on it in an attempt to delay or stop it from winning.
 
 ## The Map
 The map is the playground of the game. Each tile can be of one of these types:
 
-* **Grass** a normal plain tile. Nothing special here.
-* **Hill** an hill.
-* **Mountain** a mountain.
-* **Desert** a land covered of warm sand.
-* **Marsh** a rotten marsh.
-* **Snow** a tile entirely covered of snow or ice.
-* **Water** water tiles
-* **Fog** undiscovered tiles will be covered of fog of war. Once discovered, the tile type will be showed.
+Tile | Food | Production | Gold | Modifiers
+--- | :---: | :---: | :---: | :---:
+Grass | 2 | - | - | -
+Hill | 1 | 1 | - | + Def
+Mountain | - | 2 | 1 | ++ Def
+Water | 1 | - | 1 | -
+Desert | - | - | - | -
+Snow | - | - | - | - Def
+
+Some tiles also can host a nature element, that modify the values of the tile
+
+Nature | Food | Production | Gold | Modifiers
+--- | :---: | :---: | :---: | :---:
+Forest | +1 | +1 | - | + Def
+Jungle | +1 | -1 | - | + Def
+Marsh | -1 | - | - | - Def
+Oasis | +3 | - | +1 | -
+River | - | - | +1 | -
+Lake | +2 | - | +1 | -
+Natural Wonder | - | +2 | +3 | -
 
 ## Units
 Each unit have 5 stats:
@@ -50,3 +70,20 @@ A fight is resolved this way:
 2. The damage dealt decrease the life points of the units, and if a unit have no remaining life points, it dies. In a fight could die one, both or none of the units.
 3. The surviving units (if any) gain an Exp. If a unit is promoted this way to the Elite or Veteran rank, all the life points will restored.
 4. If the attacker kill the defender, it take its position. By the way, if the attacker get killed by the defender, the defender cannot gain the position, and stand on its tile.
+
+## Society
+Each civilization have a society system
+
+Society | Effects
+--- | --- 
+Anarchy | No production, gold, science or food.
+Dispotism | 
+Monarchy | 
+Republic | 
+Teocracy | +XX% culture
+Democracy | +50% gold and +50% science but you can't declare war.
+Socialism | 
+Nationalism | 
+Communism | +XX% production
+Fascism | 
+Police State | 
