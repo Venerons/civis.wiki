@@ -1,5 +1,39 @@
 _Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
 
+### Update 05/05/2013
+
+* Better generateMap()
+* Fix tiles and nature food/prod/gold stats
+* Add getNearTiles() and refactored where is useful
+* Add Atk/Def modifiers on tiles
+* Code Optimizations and Bug Fixs
+
+### Update 04/05/2013
+
+* (1) A settler cannot settle near (or on) a city
+* (1) A city cannot have a name already taken by another city
+* (1) City starting population increased to 2
+* (2) Only coastal city can build naval units
+
+### Update 03/05/2013
+
+* Updated unitsDB
+* New buildingsDB
+* Continued implementing city management (almost finished)
+
+### Update 02/05/2013
+
+* Decreased rendering FPS to 24 from 60
+* Continued implementing city management (still partial)
+
+### Update 01/05/2013
+
+* Updated Instructions Manual
+* Updated RoadMap
+* Fixed version numer on index.html
+* Fixed zoom rendering
+* New city management (partial)
+
 ### Update 30/04/2013
 
 * Introduced more debug controls
