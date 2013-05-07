@@ -6,8 +6,13 @@ Welcome to CivJS, the JavaScript Civilization Game!
 * [Winning](#winning)
 * [The Map](#the-map)
 * [Units](#units)
-* [Settling](#settling)
-* [Fighting](#fighting)
+	* [Fighting](#fighting)
+	* [Settling](#settling)
+	* [Unit List](#unit-list)
+* [Cities](#cities)
+	* [Buildings](#buildings)
+* [Science](#science)
+	* [Technologies](#technologies)
 * [Society](#society)
 
 ## Winning
@@ -16,7 +21,7 @@ A victory can be achieved in four different ways.
 * Domination: capture all cities of the game.
 * Culture: Obtain 10,000 culture point.
 * Economic: Acquire 10,000 Gold.
-* Technological: Be the first to reach Alpha Centauri. 
+* Technological: Be the first to discover Tecnologia Futura. 
 
 As a civilization nears one of the above mentioned victory conditions, all other civilizations will usually declare war on it in an attempt to delay or stop it from winning.
 
@@ -60,34 +65,181 @@ A unit can do various actions, depending to the unit type. Actions can be:
 * **No Orders:** Issue no orders to the unit, that will be left as it is.
 * **Settle:** Settle a city in the tile where the unit is. Only available for settlers.
 
-## Settling
-settling instructions
-
-## Fighting
+### Fighting
 A fight is resolved this way:
 
 1. Each unit deal damage to the other unit, and the damage dealt is egual to the Atk of the unit minus the Def of the other unit (Damage dealt = Atk - Def).
 2. The damage dealt decrease the life points of the units, and if a unit have no remaining life points, it dies. In a fight could die one, both or none of the units.
-3. The surviving units (if any) gain an Exp. If a unit is promoted this way to the Elite or Veteran rank, all the life points will restored.
+3. The surviving units (if any) gain an Exp. If a unit is promoted this way to the Elite or Veteran rank, the max life of the unit will be doubled and all the life points will be restored.
 4. If the attacker kill the defender, it take its position. By the way, if the attacker get killed by the defender, the defender cannot gain the position, and stand on its tile.
 
+### Settling
+settling instructions
+
+### Unit List
+Unit | Atk | Def | Mov | Initial Life | Requirements
+--- | :---: | :---: | :---: | :---: | ---
+Settler | 0 | 0 | 2 | 1 | -
+Warrior | 1 | 1 | 1 | 1 | -
+Archer | 1 | 2 | 1 | 1 | Tiro con l'Arco
+Galley | 1 | 1 | 2 | 1 | Navigazione
+
+## Cities
+cities about
+each turn will be consumed 2 food per citizen. Eventual remaining will be used to increase population. If negative, population may decrease.
+
+### Buildings
+list of buildings
+
+Building | Cost | Tech Required | Building Required | Effect
+--- | :---: | :---: | :---: | :---
+Barracks | 40 | Bronze Working | - | Units produced are automatically Veterans (+5 exp)
+Granary | 40 | Agriculture | - | +2 food
+Library | 40 | Writing | - | +1 science each 2 population
+Monument | 20 | Mysticism | - | +2 culture
+
+
+Harbor | ? | ? | - | +1 food in sea tiles
+Workshop | ? | ? | - | Provides +2 production from hills
+Iron Mine | ? | ? | - | Mountain tiles give +4 production 
+Walls | ? | ? | - | Gives +100% defensive bonus
+University | ? | ? | - | Replaces library, x4 science production
+Temple | ? | ? | - | +1 culture for every citizen in city
+Cathedral  | ? | ? | - | Replaces temple and gives +2 culture for each citizen 
+Aqueduct | ? | ? | - | Increases city's growth by half 
+Market | ? | ? | - | Doubles city gold production
+Bank | ? | ? | - | Replaces market, x4 gold production 
+Courthouse | ? | ? | - | Increases the city's workable tile region (or reduce >:( )
+Factory | ? | ? | - | Doubles the city's production 
+
+Food Buildings
+---
+Hospital
+Medical Lab
+
+
+Production Buildings
+---
+Stable (must have access to hourse resource, +2 production)
+Forge
+Nuclear Plant
+Recycling center
+Solar plant
+
+
+Gold Buildings
+---
+Lighthouse (must be near water, +1 gold in sea tiles)
+Stock exchange
+
+
+Culture Buildings
+---
+Amphitheater (+3 culture, require monument)
+Opera House
+Theater
+Museum
+Broadcast Tower
+
+
+Science Buildings
+---
+Observatory
+Public School
+Research Lab
+
+
+Other Buildings
+---
+Circus (+2 :) )
+Colosseum (+ 3 :) )
+Stadium
+Castle
+Armory
+Arsenal
+Military Academy
+Police Station
+Military Base
+Garden
+Water Mill (must be near a river, +2 food and +1 production)
+Windmill
+
+
 ## Science
-Science is produced by the player's cities and is used to pay the cost of the research of technologies.
+Science is produced by the player's cities and is used to pay the cost of the research of technologies.  
 Each turn a city produce science and the total science from all of the player's cities is used to pay the cost of the player current technology research.
+
+### Technologies
+Technology         | Cost  | Technologies Required           | Advantages Unlocked
+------------------ | :---: | ------------------------------- | -------------------
+Mysticism          | 20    | -                               | Unlock Monument
+Writing            | 20    | -                               | Unlock Library
+Agriculture        | 20    | -                               | Unlock Granary
+Hunting            | 20    | -                               | -
+Fishing            | 20    | -                               | -
+Theology           | 40    | Mysticism, Writing              | Unlock Theocracy
+Mathematics        | 40    | Writing, Wheel                  | -
+Wheel              | 40    | Agriculture                     | -
+Mining             | 40    | Agriculture                     | -
+Breeding           | 40    | Agriculture, Hunting            | -
+Archery            | 40    | Hunting                         | Unlock Archer
+Navigation         | 40    | Fishing                         | Unlock Galley
+Divine Right       | 80    | Theology                        | Unlock Monarchy
+Education          | 80    | Theology, Mathematics           | Unlock Republic
+Currency           | 80    | Mathematics                     | -
+Masonry            | 80    | Mining                          | -
+Bronze Working     | 80    | Mining                          | -
+Horse Riding       | 80    | Breeding                        | -
+Optics             | 80    | Archery, Navigation             | -
+Art                | 160   | Divine Right, Education         | -
+Literature         | 160   | Education                       | -
+Engineering        | 160   | Mathematics, Masonry            | -
+Iron Working       | 160   | Bronze Working                  | -
+Code of Chivalry   | 160   | Horse Riding, Currency          | -
+Astronomy          | 160   | Optics                          | -
+Music              | 320   | Art, Literature                 | -
+Banking            | 320   | Divine Right, Currency          | -
+Mechanics          | 320   | Engineering                     | -
+Physics            | 320   | Engineering                     | -
+Metal Casting      | 320   | Iron Working                    | -
+Scientific Theory  | 640   | Astronomy, Physics              | -
+Economy            | 640   | Banking                         | -
+Steel              | 640   | Metal Casting                   | -
+Steam Energy       | 1024  | Code of Chivalry, Steel         | -
+Gunpowder          | 1024  | Physics, Steel                  | -
+Rifling            | 2048  | Mechanics, Gunpowder            | -
+Chemistry          | 2048  | Gunpowder                       | -
+Independent Pieces | 2048  | Steam Energy                    | -
+Electricity        | 2048  | Steam Energy, Scientific Theory | -
+Radio              | 4096  | Music, Electricity              | -
+Combustion         | 4096  | Rifling, Chemistry              | -
+Plastic            | 4096  | Chemistry, Electricity          | -
+Flight             | 4096  | Independent Pieces              | -
+Mass Media         | 8192  | Radio                           | -
+Electronics        | 8192  | Radio                           | -
+Rocketry           | 8192  | Flight, Combustion              | -
+Atomic Theory      | 8192  | Combustion                      | -
+Computers          | 16384 | Electronics                     | -
+Nuclear Fission    | 16384 | Atomic Theory, Rocketry         | -
+Globalization      | 32768 | Economy, Computers              | -
+Robotics           | 32768 | Computers                       | -
+Particle Physics   | 65536 | Atomic Theory, Robotics         | -
+Nanotechnology     | 131072 | Particle Physics, Plastic       | -
+Future Technology  | 262144 | Nanotechnology, Nuclear Fission | -
 
 ## Society
 Each civilization have a society system
 
-Society | Effects
---- | --- 
-Anarchy | No production, gold, science or food.
-Dispotism | 
-Monarchy | 
-Republic | 
-Teocracy | +XX% culture
-Democracy | +50% gold and +50% science but you can't declare war.
-Socialism | 
-Nationalism | 
-Communism | +XX% production
-Fascism | 
-Police State | 
+Society      | Requirements | Effects
+------------ | ------------ | ---
+Anarchy      | -            | No production, gold, science or food.
+Dispotism    | -            | No special effects. Available on the beginning of the game.
+Monarchy     | Divine Right | -
+Republic     | Education    | -
+Teocracy     | Theology     | +XX% culture
+Democracy    | -            | +50% gold and +50% science but you can't declare war.
+Socialism    | -            | -
+Nationalism  | Economy      | -
+Communism    | Energia a Vapore oppure Pezzi indipendenti | +XX% production
+Fascism      | Mass Media   | -
+Police State | Computer oppure Combustione | -
