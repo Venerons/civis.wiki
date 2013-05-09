@@ -37,14 +37,14 @@ As a civilization nears one of the above mentioned victory conditions, all other
 ## The Map
 The map is the playground of the game. Each tile can be of one of these types:
 
-Tile     | Food  | Production | Commerce  | Movement | Modifiers
--------- | :---: | :--------: | :-------: | :------: | :---:
-Grass    | 2     | -          | -         | -        | -
-Hill     | 1     | 1          | -         | +1       | +50% Atk/Def
-Mountain | -     | 2          | -         | +2       | +100% Atk/Def
-Water    | 1     | -          | 2         | -        | -
-Desert   | -     | -          | -         | -        | -
-Snow     | -     | -          | -         | -        | -50% Atk/Def
+Tile     | Food  | Production | Commerce  | Movement | Modifiers  
+-------- | :---: | :--------: | :-------: | :------: | :---:  
+Grass    | 2     | -          | -         | -        | -  
+Hill     | 1     | 1          | -         | +1       | +50% Atk/Def  
+Mountain | -     | 2          | -         | +2       | +100% Atk/Def  
+Water    | 1     | -          | 2         | -        | -  
+Desert   | -     | -          | -         | -        | -  
+Snow     | -     | -          | -         | -        | -50% Atk/Def  
 
 Some tiles also can host a nature element, that modify the values of the tile
 
