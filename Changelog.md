@@ -1,5 +1,39 @@
 _Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
 
+### Update 22/05/2013
+
+* Add unit image on build list
+* Add new unit: scout
+* Updated unit production cost
+* Add new buildings: bank
+* Updated buildings production cost
+* Update manual
+
+### Update 21/05/2013
+
+* Updated EaselJS library to version 0.6.1
+* Removed unused libraries SoundJS, TweenJS and PreloadJS
+* Updated ReadMe
+* Implemented streets
+* Add New unit: worker
+* Updated city graphics
+* Add automated build shell script
+
+### Update 16/05/2013
+
+* Reintroduced Gold instead of Commerce
+* Refactored food/prod/gold values
+* New tiles tundra and plain
+* New nature element Jungle
+* Base science production is equal to the cities population
+* Buildings and unit maintenance cost
+
+### Update 10/05/2013 (Version 0.3.0)
+
+* Tagged version 0.3.0
+* Fix messages callback behaviour
+* Updated manual.txt
+
 ### Update 09/05/2013
 
 * Add oasis
@@ -10,6 +44,7 @@ _Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
 * Update Gold production
 * Update Science production
 * Add Market
+* New HUD graphics
 
 ### Update 08/05/2013
 
