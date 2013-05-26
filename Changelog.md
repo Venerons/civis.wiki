@@ -1,5 +1,29 @@
 _Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
 
+### Update 26/05/2013
+
+* Code optimization and correction
+* Initial implementation of newer discoverTiles()
+* Update roadmap
+
+### Update 25/05/2013
+
+* Improved random map generation
+* Bugfix
+
+### Update 24/05/2013
+
+* Add new units: Catapult, Horseman, Galleon, Knight, Spearman, Swordsman, Trireme, Lancer
+* Add unit obsolescence
+* Updated Manual
+* Changed pointIsNearWater() in pointIsNearTile()
+
+### Update 23/05/2013
+
+* Add new nature element: atoll
+* Updated to PhoneGap 2.7.0
+* Improved random map generation
+
 ### Update 22/05/2013
 
 * Add unit image on build list
