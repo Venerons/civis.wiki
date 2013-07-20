@@ -1,12 +1,18 @@
-_Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
+_Copyright (c) 2013 Daniele Veneroni. Released under GPLv3 License. See LICENSE.md for further information._
 
 This document outlines the general goals for CivJS ongoing development.
 
-### Version 0.5.0 (June 2013)
+### Version 0.5.0 (August 2013)
 
 **Done**
 
-_nothing_
+* New main menu screen
+* New License (from MIT License to GNU GPLv3)
+* Changed Galley with Trireme
+* Updated to PhoneGap 2.9.0
+* Toolbars overflow to minimal support small screens
+* Block screen orientation to landscape
+* MinAndroidSDK set to 7 (Android 2.1)
 
 **Todo**
 
@@ -19,7 +25,7 @@ _nothing_
 * better discoverTiles() (implementare la distanza di visuale, ovvero se stai su una collina vedi più lontano, su una montagna ancora di più. Colline, montagne, foreste e giungle tuttavia possono bloccare la visuale.) _(PARTIAL)_
 * Code optimizations and Bug Fixes
 
-### Version 0.6.0 (Unsheduled)
+### Version 0.6.0 (October 2013)
 
 * Basic enemy AI
 
