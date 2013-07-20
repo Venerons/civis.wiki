@@ -1,4 +1,39 @@
-_Copyright (c) 2013 Daniele Veneroni. Released under MIT License._
+_Copyright (c) 2013 Daniele Veneroni. Released under GPLv3 License. See LICENSE.md for further information._
+
+### Update 20/07/2013
+
+* Block screen orientation to landscape
+* MinAndroidSDK set to 7 (Android 2.1)
+
+### Update 02/07/2013
+
+* Add overflow on menubar and actionbar to minimal support small screens
+
+### Update 28/06/2013
+
+* Update to PhoneGap 2.9.0 
+
+### Update 23/06/2013
+
+* Changed Galley with Trireme
+
+### Update 10/06/2013
+
+* Added LICENSE.md
+* Removed LICENSE.txt
+
+### Update 08/06/2013
+
+* Changed directories name
+* Changed license (from MIT License to GNU GPLv3)
+* Changed index.html
+* Removed jQuery Mobile
+* Added Lungo.js
+
+### Update 07/06/2013
+
+* Updated config.xml
+* Updated splash screens
 
 ### Update 31/05/2013 (Version 0.4.0)
 
