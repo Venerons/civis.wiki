@@ -1,4 +1,5 @@
-_Copyright (c) 2013 Daniele Veneroni. Released under GPLv3 License. See LICENSE.md for further information._
+_Copyright (c) 2013 Daniele Veneroni._  
+_Released under GPLv3 License. See [LICENSE.md](../LICENSE.md) for further information._
 
 This document outlines the general goals for CivJS ongoing development.
 
@@ -6,13 +7,7 @@ This document outlines the general goals for CivJS ongoing development.
 
 **Done**
 
-* New main menu screen
-* New License (from MIT License to GNU GPLv3)
-* Changed Galley with Trireme
-* Updated to PhoneGap 2.9.0
-* Toolbars overflow to minimal support small screens
-* Block screen orientation to landscape
-* MinAndroidSDK set to 7 (Android 2.1)
+* Update ReadMe
 
 **Todo**
 
