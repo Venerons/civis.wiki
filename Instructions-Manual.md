@@ -81,7 +81,7 @@ A unit can do various actions. Actions can be:
 Some units have also special orders, depending to the unit type. Actions can be:
 
 * **Settle:** Settle a city in the tile where the unit is. Only available for settlers.
-* **Build Streer:** Build a street on the tile where the unit stands. A street reduce the Mov needed to enter the tile.
+* **Build Street:** Build a street on the tile where the unit stands. A street reduce the Mov needed to enter the tile.
 * **Build Improvement:** Build an improvement. An improvement can improve a tile Food/Production/Gold values.
 
 ### Fighting
