@@ -118,16 +118,14 @@ Galleon            | 120   | 3     | 3     | 3     | 1            | Astronomy   
 _RENAISSANCE ERA_  |       |       |       |       |              |                  |  
 Lancer             | 125   | 4     | 3     | 2     | 1            | Metal Casting    | Rifling  
 _INDUSTRIAL ERA_   |       |       |       |       |              |                  |  
--                  | -     | -     | -     | -     | -            | -                | -  
+ \-                | -     | -     | -     | -     | -            | -                | -  
 _MODERN ERA_       |       |       |       |       |              |                  |  
--                  | -     | -     | -     | -     | -            | -                | -  
+ \-                | -     | -     | -     | -     | -            | -                | -  
 _ATOMIC ERA_       |       |       |       |       |              |                  |  
--                  | -     | -     | -     | -     | -            | -                | -  
+ \-                | -     | -     | -     | -     | -            | -                | -  
 _INFORMATION ERA_  |       |       |       |       |              |                  |  
--                  | -     | -     | -     | -     | -            | -                | -  
+ \-                | -     | -     | -     | -     | -            | -                | -  
 _FUTURE ERA_       |       |       |       |       |              |                  |  
--                  | -     | -     | -     | -     | -            | -                | -  
-
 Infantry           | 375   | ?     | ?     | ?     | 1            | Independent Pieces |  
 Tank               | 375   | ?     | ?     | ?     | 1            | Combustion         |  
 Marine             | 400   | ?     | ?     | ?     | 1            | Plastic            |  
